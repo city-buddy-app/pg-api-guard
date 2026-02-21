@@ -1,0 +1,41 @@
+{
+  "name": "pg-api-guard",
+  "version": "1.0.0",
+  "description": "PostgreSQL-backed daily API usage limiter. Prevent bill shock.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "api",
+    "rate-limit",
+    "usage",
+    "postgresql",
+    "postgres",
+    "budget",
+    "openai",
+    "billing",
+    "daily-limit",
+    "cost-control"
+  ],
+  "author": "",
+  "license": "MIT",
+  "homepage": "https://github.com/ArtBIT/pg-api-guard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArtBIT/pg-api-guard.git"
+  },
+  "peerDependencies": {
+    "pg": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.0",
+    "pg": "^8.13.0",
+    "typescript": "^5.7.0"
+  }
+}
